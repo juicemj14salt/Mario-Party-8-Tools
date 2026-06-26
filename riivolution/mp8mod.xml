@@ -1,0 +1,16 @@
+<wiidisc version="1">
+	<id game="RM8" />
+	<options>
+		<section name="Options">
+			<option name="/Enable MP8 Mod">
+				<choice name="Enabled">
+					<patch id="mp8mod" />
+				</choice>
+			</option>
+		</section>
+	</options>
+	<patch id="mp8mod">
+		<folder external="/mp8mod" recursive="false" />
+		<folder external="/mp8mod" disc="/" />
+	</patch>
+</wiidisc>
